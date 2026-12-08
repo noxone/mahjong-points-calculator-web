@@ -2,13 +2,12 @@ group = "org.olafneumann.mahjong.points"
 version = "1.0-SNAPSHOT"
 
 plugins {
-    kotlin("multiplatform") version "2.4.21"
+    kotlin("multiplatform") version "2.5.0"
     id("io.gitlab.arturbosch.detekt").version("1.22.0")
 }
 
 repositories {
     mavenCentral()
-    maven("https://maven.pkg.jetbrains.space/public/p/kotlinx-html/maven")
 }
 
 kotlin {
