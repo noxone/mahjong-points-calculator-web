@@ -68,11 +68,11 @@ jobs:
       # set up QEMU to enable build of images for multiple architectures
       - name: Set up QEMU
         if: ${{ inputs.appEnvironment == 'github' }}
-        uses: docker/setup-qemu-action@v3
+        uses: docker/setup-qemu-action@v4
 
       # generate and publish docker image containing the generated page
       - name: Set up Docker Buildx
-        uses: docker/setup-buildx-action@v3
+        uses: docker/setup-buildx-action@v4
 
       # cache docker layers
       - name: Cache Docker layers
@@ -91,7 +91,7 @@ jobs:
           username: ${{ secrets.DOCKERHUB_USERNAME }}
           password: ${{ secrets.DOCKERHUB_TOKEN }}
       - name: Build and push Docker images
-        uses: docker/build-push-action@v6.19.2
+        uses: docker/build-push-action@v7.2.0
         with:
           context: .
           platforms: ${{ env.docker-platforms }}
