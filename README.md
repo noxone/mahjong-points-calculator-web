@@ -26,7 +26,7 @@ docker run -d -p 80:80 noxone/mahjongpoints
 ### Build
 
 1. Clone the project
-2. In the project's root directory execute
+2. With JDK 21 installed, run this from the project's root directory:
 
    ```bash
    gradlew clean build
